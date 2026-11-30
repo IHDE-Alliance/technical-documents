@@ -7,7 +7,7 @@ semantic artifacts, service interfaces, software practices, and resource sharing
 across heliophysics data providers.
 
 Accepted Recommendations and Standards are also published, with DOIs, to the
-[IHDEA Technical Documents community on Zenodo](https://zenodo.org/communities/idhea-tech-docs/),
+[IHDEA Technical Documents community on Zenodo](https://zenodo.org/communities/ihdea-tech-docs/),
 and all accepted documents are listed on the documents page of
 [ihdea.net](https://ihdea.net).
 
