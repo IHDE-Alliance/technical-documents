@@ -94,7 +94,7 @@ Reference implementations, example code, and schemas offered as evidence of
 implementation should, where possible, be published under an OSI-approved open
 source license (e.g. Apache-2.0, BSD-3-Clause, MIT) in a public repository, with
 a persistent identifier cited in the document. Authors must disclose any known
-patent claims or other IP encumbrances when they submit.
+patent claims or other Intelectual Property (IP) encumbrances when they submit.
 
 ## How to contribute
 
