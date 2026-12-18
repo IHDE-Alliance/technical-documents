@@ -74,7 +74,8 @@ Every document must be submitted in **both** of these forms:
    alongside the PDF so future editors can revise it. Plain text is not
    acceptable.
 
-Use the IHDEA technical document template where possible. Every document must
+Use the [IHDEA technical document template](docs/TEMPLATE_for_Technical_Documents.md)
+where possible. Every document must
 include the required template elements: title page with document type, DOI,
 title, authors (with ORCiDs), contact email, abstract, status history, and
 (for Recommendations and Standards) the relevant IHDEA working group and the
